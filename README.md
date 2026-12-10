@@ -29,24 +29,18 @@ I'm building my career in Software Engineering, with an exclusive focus on **Jav
 This account is dedicated to completed, reviewed and documented projects that demonstrate my technical knowledge and software engineering skills.
 
 ### Development & Experiments
-For exercises, prototypes, experiments and projects still under development, visit my secondary GitHub account:
-
-[YOUR TEST ACCOUNT URL]
+Coming soon: an account exclusively for software testing
 
 ### Current Focus
-
 Continuously improving my Java development skills through practical projects, software engineering principles and backend development.
 
 ---
 
 **JAVA EVOLUTION**
-
 Technology built with purpose.
-
 <p align="center">
   I'm a back-end developer working with the Java ecosystem ☕
 </p>
-
 <details>
   Hello, I’m Auridinei. I’m a back-end developer working with Java. I am a person with a disability, but that doesn’t hold me back—in      fact, it serves as fuel for me to overcome obstacles. 
 </details>
