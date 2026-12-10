@@ -1,5 +1,48 @@
 <h1 align="center">Hello, my name is Auridinei 👋</h1>
 
+# Aury Lima | Java Software Engineer
+
+Welcome to my professional GitHub profile.
+
+I'm building my career in Software Engineering, with an exclusive focus on **Java and the JVM ecosystem**.
+
+### About Me
+
+- Java Software Development.
+- Object-Oriented Programming (OOP).
+- Backend Development.
+- RESTful APIs.
+- Spring Boot.
+- SQL and PostgreSQL.
+- Hibernate and JPA.
+- Software Architecture.
+
+### Technology Stack
+**Core:** Java | JVM
+**Backend:** Spring Boot | Spring Framework
+**Database:** PostgreSQL | SQL
+**Persistence:** Hibernate | JPA
+**Build Tools:** Maven | Gradle
+**Version Control:** Git | GitHub
+
+### Professional Portfolio
+This account is dedicated to completed, reviewed and documented projects that demonstrate my technical knowledge and software engineering skills.
+
+### Development & Experiments
+For exercises, prototypes, experiments and projects still under development, visit my secondary GitHub account:
+
+[YOUR TEST ACCOUNT URL]
+
+### Current Focus
+
+Continuously improving my Java development skills through practical projects, software engineering principles and backend development.
+
+---
+
+**JAVA EVOLUTION**
+
+Technology built with purpose.
+
 <p align="center">
   I'm a back-end developer working with the Java ecosystem ☕
 </p>
