@@ -1,80 +1,97 @@
-<h1 align="center">Hello, my name is Auridinei 👋</h1>
+# AURY LIMA
+### Java Developer | JVM Ecosystem | Backend Engineering
 
-# Aury Lima | Java Software Engineer
+Building software with Java. Learning, creating and evolving through engineering.
 
-Welcome to my professional GitHub profile.
+---
 
-I'm building my career in Software Engineering, with an exclusive focus on **Java and the JVM ecosystem**.
+## ABOUT ME
 
-### About Me
+I'm a developer focused exclusively on **Java and the JVM ecosystem**, currently building my foundation in Software Engineering and Backend Development.
 
-- Java Software Development.
-- Object-Oriented Programming (OOP).
-- Backend Development.
-- RESTful APIs.
-- Spring Boot.
-- SQL and PostgreSQL.
-- Hibernate and JPA.
-- Software Architecture.
+My goal is to develop reliable, scalable and maintainable software through solid engineering principles and continuous learning.
 
-### Technology Stack
-**Core:** Java | JVM
-**Backend:** Spring Boot | Spring Framework
-**Database:** PostgreSQL | SQL
-**Persistence:** Hibernate | JPA
-**Build Tools:** Maven | Gradle
-**Version Control:** Git | GitHub
+- Focus: Java Development
+- Specialization path: Backend Engineering
+- Ecosystem: Java Virtual Machine (JVM)
+- Currently studying: Java, OOP and Software Engineering
+- Long-term goal: Professional Java Software Engineer
 
-### Professional Portfolio
-This account is dedicated to completed, reviewed and documented projects that demonstrate my technical knowledge and software engineering skills.
+---
 
-### Development & Experiments
-Coming soon: an account exclusively for software testing
+## TECHNOLOGY STACK
 
-### Current Focus
-Continuously improving my Java development skills through practical projects, software engineering principles and backend development.
+### Core
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JVM](https://img.shields.io/badge/JVM-333333?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+### Database
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Development Tools
+![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+
+
+## GITHUB STATISTICS
+
+![Stars](https://img.shields.io/github/stars/AuryLima?style=flat-square&label=Stars)
+![Followers](https://img.shields.io/github/followers/AuryLima?style=flat-square&label=Followers)
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAuryLima&query=%24.public_repos&label=Repositories&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=AuryLima&style=flat-square&color=555555)
+
+
+## GITHUB COMMUNITY
+
+![GitHub Stars](https://img.shields.io/github/stars/AuryLima?style=for-the-badge&logo=github&label=TOTAL%20STARS)
+
+![GitHub Followers](https://img.shields.io/github/followers/AuryLima?style=for-the-badge&logo=github&label=FOLLOWERS)
+
+---
+
+## CURRENT FOCUS
+
+- Java Fundamentals
+- Object-Oriented Programming
+- Collections Framework
+- Streams API
+- Exception Handling
+- Clean Code
+- Software Engineering Principles
+
+### Future Learning Path
+
+- Spring Boot
+- RESTful APIs
+- PostgreSQL
+- Hibernate / JPA
+- Automated Testing
+- Software Architecture
+
+---
+
+## PROFESSIONAL PHILOSOPHY
+
+I believe that good software engineering begins with strong fundamentals, disciplined learning and a commitment to writing clean, maintainable code.
+
+Every project is an opportunity to improve.
 
 ---
 
 **JAVA EVOLUTION**
-Technology built with purpose.
-<p align="center">
-  I'm a back-end developer working with the Java ecosystem ☕
-</p>
-<details>
-  Hello, I’m Auridinei. I’m a back-end developer working with Java. I am a person with a disability, but that doesn’t hold me back—in      fact, it serves as fuel for me to overcome obstacles. 
-</details>
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AuryLima)](https://github.com/stats-organization/github-stats-extended)
+*Technology built with purpose.*
 
-## Technologies I study and work with
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## Currently
-- 🔭 Building my portfolio with Java back-end projects
-- 🌱 Learning more about Spring Boot, microservices and cloud
-- 💬 Ask me about Java, REST APIs and databases
-- 🤝 Open to collaborations and open source contributions
-
-## Vamos Conversar?
-<p align="center">
-  <a href="https://www.linkedin.com/in/auridinei-abreu/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:auridineiabreu@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-
-
-
-
-
+[GitHub](https://github.com/AuryLima)
